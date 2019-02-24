@@ -49,8 +49,8 @@ if ((FIPS_MACOS OR FIPS_WINDOWS OR FIPS_LINUX) AND NOT (FIPS_RASPBERRYPI OR FIPS
         elseif (FIPS_LINUX)
             add_definitions(-DFIPS_GLFW_LINUX=1)
             if (NOT DEFINED FIPS_WAYLAND)
-				set(FIPS_WAYLAND FALSE CACHE BOOL "Set to true to build for wayland" FORCE)
-			endif()
+                set(FIPS_WAYLAND FALSE CACHE BOOL "Set to true to build for wayland" FORCE)
+            endif()
             if (FIPS_WAYLAND)
                 add_definitions(-DFIPS_WAYLAND=1)
                 find_package(ECM REQUIRED NO_MODULE)
@@ -100,12 +100,12 @@ if ((FIPS_MACOS OR FIPS_WINDOWS OR FIPS_LINUX) AND NOT (FIPS_RASPBERRYPI OR FIPS
                 fips_dir(glfw/src GROUP .)
                 fips_files(
                     wl_platform.h
-					posix_time.h posix_thread.h xkb_unicode.h egl_context.h
-					osmesa_context.h
-					wl_init.c wl_monitor.c wl_window.c
-					posix_time.c posix_thread.c xkb_unicode.c
-					egl_context.c osmesa_context.c
-					linux_joystick.h linux_joystick.c
+                    posix_time.h posix_thread.h xkb_unicode.h egl_context.h
+                    osmesa_context.h
+                    wl_init.c wl_monitor.c wl_window.c
+                    posix_time.c posix_thread.c xkb_unicode.c
+                    egl_context.c osmesa_context.c
+                    linux_joystick.h linux_joystick.c
                 )
                 fips_libs(GL)
             else()
