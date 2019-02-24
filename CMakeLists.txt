@@ -61,7 +61,7 @@ if ((FIPS_MACOS OR FIPS_WINDOWS OR FIPS_LINUX) AND NOT (FIPS_RASPBERRYPI OR FIPS
                 find_package(WaylandProtocols 1.15 REQUIRED)
 
                 include_directories("${Wayland_INCLUDE_DIRS}")
-                fips_libs("${Wayland_LIBRARIES}" "${CMAKE_THREAD_LIBS_INIT}" EGL GLESv2)
+                fips_libs("${Wayland_LIBRARIES}" "${CMAKE_THREAD_LIBS_INIT}" EGL)
 
                 find_package(XKBCommon REQUIRED)
                 include_directories("${XKBCOMMON_INCLUDE_DIRS}")
