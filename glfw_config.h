@@ -36,7 +36,11 @@
 
 // Define this to 1 if building GLFW for X11
 #if FIPS_GLFW_LINUX
+#if FIPS_WAYLAND
+#define _GLFW_WAYLAND (1)
+#else
 #define _GLFW_X11 (1)
+#endif
 // Define this to 1 if building GLFW for Win32
 #elif FIPS_GLFW_WINDOWS
 #define _GLFW_WIN32 (1)
@@ -53,7 +57,11 @@
 // #define _GLFW_EGL
 // Define this to 1 if building GLFW for GLX
 #if FIPS_GLFW_LINUX
+#if FIPS_WAYLAND
+#define _GLFW_EGL (1)
+#else
 #define _GLFW_GLX (1)
+#endif
 // Define this to 1 if building GLFW for WGL
 #elif FIPS_GLFW_WINDOWS
 #define _GLFW_WGL (1)
